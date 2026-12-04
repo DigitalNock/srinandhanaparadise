@@ -4,7 +4,7 @@ export const project = {
   tagline: 'Designed For Modern Family Living',
   address:
     'Hilalige Rd, Nearby Gold Coins Club, Glass Factory Layout, Electronic City Phase-2, Andapura, Karnataka 560100',
-  phone: '+91 9066 664 444',
+  phone: '+91 9066 663 333',
   email: 'info@spacez.in',
 
   badges: [
