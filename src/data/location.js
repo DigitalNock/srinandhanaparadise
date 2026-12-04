@@ -13,8 +13,8 @@ export const project = {
     'Sri Nandana Paradise, Andapura Village, Attibele Hobli, Anekal, Bengaluru',
 
   // Contact Details
-  phone: '+91-8884656600',
-  whatsapp: '+91-8884656600',
+  phone: '+91-9066663333',
+  whatsapp: '+91-9066663333',
   email: 'Srinandanaparadise@gmail.com',
 }
 

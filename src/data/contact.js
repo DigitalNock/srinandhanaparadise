@@ -1,6 +1,6 @@
 // TODO: developer se asli details lo
 export const contact = {
-  phone: '+91-8884656600',      // dikhne wala number
+  phone: '+91-9066663333',      // dikhne wala number
   email: 'srinandanaparadise@gmail.com',
   hours: 'Mon to Sun, 9 AM to 7 PM',
 
